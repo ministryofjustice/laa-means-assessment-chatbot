@@ -12,7 +12,7 @@ boolean-py==4.0
 brotli==1.1.0
 build==1.2.2.post1
 cachecontrol[filecache]==0.14.1
-certifi==2024.12.14
+certifi==2026.10.18
 cffi==1.17.1
 charset-normalizer==3.4.0
 click==8.1.8
